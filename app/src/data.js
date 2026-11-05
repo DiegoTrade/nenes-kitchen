@@ -814,6 +814,14 @@ var RECETAS = [
  tip:'Tienen muchas calorías: dos galletas son una porción. Ponles proteína encima, como salmón ahumado, atún o queso fresco, y son una merienda completa.',
  keep:'2 semanas en un bote hermético, fuera de la nevera. Si se ablandan, 5 minutos al horno.'},
 
+{id:'aros-cebolla-parmesano', n:'Aros de cebolla con parmesano', t:'snack', p:null, ic:'🧅', o:'vi', min:10, x:'18 min de horno', s:4, sn:'de un cuarto de bandeja', pr:14, ch:4, gr:12, kc:180,
+ d:'Aros de cebolla al horno sobre un lecho de parmesano que se funde y queda crujiente, como una galleta de queso.',
+ cr:'Receta viral de Instagram. Aquí con 150 g de parmesano en vez de 200 g: sigue crujiendo y tiene menos grasa.',
+ i:[[200,'g','Cebolla','v','2 pequeñas'],[150,'g','Parmesano','h','rallado fino'],[0.5,'cda','Aceite de oliva','e'],[0.5,'cdta','Ajo en polvo','e'],[1,'cdta','Pimentón dulce','e'],[null,'','Sal','e','muy poca: el parmesano ya es salado']],
+ st:['Enciende el horno a 200 °C y forra una bandeja con papel de horno.','Pela las cebollas y córtalas en rodajas de medio centímetro. Separa los aros.','Mezcla los aros con el aceite, el ajo en polvo, el pimentón y una pizca de sal.','Haz montoncitos de parmesano en la bandeja, del tamaño de cada aro, y aplástalos un poco. Pon un aro encima de cada uno.','Hornea 15 a 18 minutos, hasta que el queso esté dorado por los bordes.','Déjalos enfriar 5 minutos en la bandeja: al enfriarse el queso se pone crujiente. Despégalos con una espátula.'],
+ tip:'Mejor de acompañamiento, con pollo o pescado a la plancha, que para picar del bol. Si se queman los bordes antes de que la cebolla esté blanda, corta los aros más finos.',
+ keep:'Recién hechos están mejor. Si sobran, 3 o 4 minutos al horno para que vuelvan a crujir.'},
+
 /* ---------------- SALSAS Y BASES ---------------- */
 {id:'pan-cottage', n:'Pan plano de cottage', t:'base', p:null, ic:'🫓', o:'vi', min:5, x:'35 min de horno', s:2, sn:'de media pieza', pr:21, ch:4, gr:12, kc:200,
  d:'Cottage y huevo triturados y al horno: sale una lámina fina que sirve de wrap, de base de pizza o de pan de sándwich.',
@@ -823,6 +831,15 @@ var RECETAS = [
  tip:'Ideas: wrap de pata asada con lechuga y mojo verde, o base de pizza con tomate triturado y mozzarella, 5 minutos más al horno. Sin escurrir el cottage queda blando y se rompe.',
  fam:'Es la misma para todos.',
  keep:'3 días en la nevera, con papel de horno entre piezas. Se calienta en la sartén sin aceite.'},
+
+{id:'wraps-zanahoria', n:'Wraps de zanahoria y mozzarella', t:'base', p:null, ic:'🥕', o:'vi', min:10, x:'30 min de horno', s:2, sn:'de 1 wrap', pr:13, ch:5, gr:11, kc:170,
+ d:'Zanahoria rallada, huevo y mozzarella al horno: salen dos tortitas finas que se doblan como un wrap. 5 g de carbos cada una.',
+ cr:'Idea de @ashmeredith11 en Instagram.',
+ i:[[120,'g','Zanahoria','v','2 medianas, ralladas fino'],[1,'','Huevos','h'],[80,'g','Mozzarella rallada','h','de pizza, mejor light; no sirve la fresca en bola'],[0.5,'cdta','Ajo en polvo','e'],[0.5,'cdta','Pimentón de la Vera','e','ahumado'],[null,'','Sal','e'],[null,'','Pimienta negra','e']],
+ st:['Enciende el horno a 200 °C (180 °C con ventilador) y forra una bandeja con papel de horno.','Pon la zanahoria rallada en un paño limpio y estrújala con fuerza hasta que no suelte más agua. Es el paso más importante: si queda húmeda, el wrap se rompe.','Mezcla la zanahoria con el huevo, la mozzarella, el ajo, el pimentón, sal y pimienta.','Extiende la mezcla en dos círculos finos, de unos 3 mm, sobre el papel. Que no queden zonas gruesas.','Hornea 25 a 30 minutos, hasta que estén dorados por los bordes.','Déjalos enfriar 5 minutos antes de despegarlos del papel con cuidado.'],
+ tip:'Rellénalo con pollo, queso cottage, aguacate y rúcula, o con pata asada y mojo verde. Con pollo dentro es una comida completa.',
+ fam:'Es el mismo para todos.',
+ keep:'2 días en la nevera, con papel de horno entre ellos. Se calientan 1 minuto en la sartén sin aceite.'},
 
 {id:'pan-semillas', n:'Pan de semillas con skyr', t:'base', p:null, ic:'🍞', o:'vi', min:15, x:'1 h 15 min de horno', s:12, sn:'de 1 rebanada', pr:12, ch:2, gr:13, kc:180, prep:true,
  d:'Un pan de molde de verdad hecho con pipas, linaza, huevo y skyr. Sin harina: 2 g de carbos por rebanada.',
