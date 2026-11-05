@@ -139,6 +139,8 @@ T = {
  'Sésamo': (18, 12, {'cdta': 3}),
  'Pimienta palmera o ñora': (10, 30, {'': 6}),
  'Mojo verde': (0.5, 3, {'cda': 15}), 'Mojo rojo': (1, 4, {'cda': 15}), 'Guasacaca': (1, 2, {'cda': 15}),
+ 'Miso': (12, 20, {'cda': 17}),                                # blanco o amarillo
+ 'Setas de ostra': (3.3, 3.8, {}),
 }
 IGNORE_UNITS = {'hoja', 'rama', 'pizca'}
 

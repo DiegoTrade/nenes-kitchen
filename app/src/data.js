@@ -525,6 +525,15 @@ var RECETAS = [
  fam:'Para los demás, la misma boloñesa con pasta.',
  keep:'3 días en la nevera. Se recalienta bien en la sartén.'},
 
+{id:'repollo-miso-salmon', n:'Repollo asado con setas al miso y salmón', t:'fuerte', p:'pescado', o:'vi', min:20, x:'35 min de horno', s:4, pr:39, ch:14, gr:30, kc:490,
+ d:'Cuñas de repollo asadas hasta que se tuestan los bordes, con una salsa cremosa de setas y miso por encima y salmón hecho en la misma bandeja.',
+ cr:'Idea de @saltnpepperhere en Instagram, una de sus recetas más hechas. Aquí con queso fresco batido en vez de nata, aceite de oliva en vez de casi toda la mantequilla, y salmón para que sea plato completo.',
+ i:[[900,'g','Col o repollo','v','1 repollo mediano, en 8 cuñas'],[600,'g','Lomo de salmón','p','4 lomos, o pollo o entrecot'],[250,'g','Champiñones','v','laminados'],[200,'g','Setas de ostra','v','o shiitake, desmenuzadas'],[3,'diente','Ajo','v','picados'],[2,'cda','Miso','d','blanco o amarillo'],[60,'g','Queso fresco batido 0 %','h','4 cucharadas, frío'],[1,'cda','Salsa de soja','e'],[15,'g','Mantequilla','h'],[2,'cda','Aceite de oliva','e'],[null,'','Cebollino o cebolleta','v','al servir'],[null,'','Sal y pimienta','e']],
+ st:['Enciende el horno a 220 °C y forra una bandeja grande con papel de horno.','Corta el repollo en 8 cuñas sin quitar el tronco, para que no se deshagan. Úntalas con 1 cucharada y media de aceite, sal y pimienta.','Ásalas 20 minutos, dales la vuelta y ásalas 15 minutos más, hasta que los bordes estén muy tostados.','Cuando les des la vuelta, haz sitio en la bandeja y pon el salmón, con sal y unas gotas de aceite. Se hace en esos 12 a 15 minutos.','Mientras tanto, en un bol mezcla el miso con el queso fresco batido hasta que quede liso.','Calienta el resto del aceite y la mantequilla en una sartén grande a fuego fuerte. Echa las setas sin removerlas 2 minutos para que se doren, y luego saltéalas 5 minutos más.','Añade el ajo, 1 minuto, y después la soja. Aparta la sartén del fuego, espera un minuto y mezcla con la crema de miso. Si está muy espesa, añade un chorrito de agua.','Sirve cada cuña de repollo con las setas por encima, el salmón al lado y cebollino picado.'],
+ tip:'La crema de miso siempre fuera del fuego: si hierve, el queso se corta. No eches más sal a las setas, el miso y la soja ya son salados.',
+ fam:'Es el mismo para todos. Los demás pueden añadir arroz blanco.',
+ keep:'El repollo y las setas, 3 días en la nevera. Se recalientan en el horno; el salmón, mejor hecho al momento.'},
+
 /* ---------------- PLATOS FUERTES: COCINA ASIÁTICA ---------------- */
 {id:'larb-pollo', n:'Larb de pollo en hojas de lechuga', t:'fuerte', p:'pollo', o:'as', min:15, s:2, pr:53, ch:16, gr:23, kc:480,
  d:'Pollo picado con lima, guindilla y mucha menta, envuelto en lechuga. Fresco, picante y muy rápido.',
