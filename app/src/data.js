@@ -939,7 +939,23 @@ var RECETAS = [
  d:'Salsa griega de yogur, pepino, ajo y eneldo. Para kofta, pollo, cordero y salmón.',
  i:[[300,'g','Skyr o yogur alto en proteína','h'],[0.5,'','Pepino','v'],[1,'diente','Ajo','v'],[0.5,'','Limón','v'],[null,'','Eneldo o perejil','v'],[1,'cda','Aceite de oliva','e'],[null,'','Sal','e']],
  st:['Ralla el pepino, sálalo y apriétalo con las manos para quitarle el agua.','Mézclalo con el skyr, el ajo rallado, el aceite, el zumo de limón, eneldo picado y sal.','Déjalo 30 minutos en la nevera antes de servir.'],
- keep:'3 días en la nevera.'}
+ keep:'3 días en la nevera.'},
+
+{id:'hummus', n:'Hummus', t:'base', p:null, ic:'🫘', o:'in', min:10, s:8, sn:'de 3 cucharadas', pr:3, ch:6, gr:7, kc:100,
+ d:'Crema de garbanzos con tahini, limón y ajo. Para mojar verduras crudas o para acompañar pollo, cordero o pescado a la plancha.',
+ i:[[1,'lata','Garbanzos cocidos','d','de 400 g (o un bote), escurridos'],[3,'cda','Tahini','d','pasta de sésamo'],[1,'','Limón','v','el zumo'],[1,'diente','Ajo','v'],[2,'cda','Aceite de oliva','e','1 para la crema y 1 para servir'],[4,'cda','Agua muy fría','e'],[0.5,'cdta','Comino molido','e'],[null,'','Sal','e'],[null,'','Pimentón de la Vera','e','para servir'],[null,'','Perejil','v','para servir']],
+ st:['Escurre y enjuaga los garbanzos. Si tienes 10 minutos, quítales la piel frotándolos entre las manos dentro de un bol con agua: las pieles flotan y el hummus queda mucho más fino.','En la batidora, tritura primero el tahini con el zumo de limón, el ajo y una pizca de sal, hasta que espese y se ponga más claro.','Añade los garbanzos, el comino y 1 cucharada de aceite. Tritura 2 o 3 minutos y ve añadiendo el agua muy fría cucharada a cucharada, hasta que quede cremoso.','Prueba y ajusta de sal y de limón.','Sírvelo haciendo un hueco en el centro con el dorso de una cuchara, con el resto del aceite, pimentón y perejil picado.'],
+ tip:'Para mojar: pepino, pimiento, apio, endivias o tomates cherry, o las galletas de semillas. Con pan de pita o nachos los carbos se disparan. Sirve 3 cucharadas en un cuenco en vez de comer del táper.',
+ fam:'Los demás pueden mojarlo con pan de pita.',
+ keep:'4 días en la nevera, tapado y con un hilo de aceite por encima.'},
+
+{id:'baba-ganoush', n:'Baba ganoush', t:'base', p:null, ic:'🍆', o:'in', min:15, x:'45 min de horno', s:8, sn:'de 3 cucharadas', pr:2, ch:3, gr:7, kc:80,
+ d:'Crema de berenjena asada con tahini, limón y ajo, con un toque ahumado. Para mojar verduras crudas o para acompañar cordero, pollo o salmón.',
+ i:[[2,'','Berenjena','v','grandes'],[3,'cda','Tahini','d','pasta de sésamo'],[1,'','Limón','v','el zumo'],[1,'diente','Ajo','v'],[2,'cda','Aceite de oliva','e','1 para la crema y 1 para servir'],[0.5,'cdta','Comino molido','e'],[null,'','Sal','e'],[null,'','Pimentón de la Vera','e','para servir'],[null,'','Perejil','v','para servir']],
+ st:['Enciende el horno a 220 °C. Pincha las berenjenas con un tenedor por varios sitios.','Ásalas enteras 40 a 45 minutos, dándoles la vuelta a mitad, hasta que estén arrugadas y muy blandas. Para un sabor más ahumado, ponlas los últimos 5 minutos bajo el grill del horno.','Déjalas templar 10 minutos, ábrelas y saca la pulpa con una cuchara. Déjala en un colador otros 5 minutos para que escurra el líquido amargo.','Machaca la pulpa con un tenedor junto con el tahini, el zumo de limón, el ajo rallado, el comino, 1 cucharada de aceite y sal. Si la quieres más fina, tritúrala un poco, sin pasarte: queda mejor con algo de textura.','Prueba y ajusta. Sírvelo con el resto del aceite, pimentón y perejil picado.'],
+ tip:'Para mojar: pepino, pimiento, apio o endivias. También va muy bien como salsa con cordero, pollo o salmón a la plancha. Unos granos de granada por encima quedan preciosos.',
+ fam:'Es el mismo para todos. Los demás pueden mojarlo con pan de pita.',
+ keep:'3 días en la nevera, tapado.'}
 ];
 
 /* Recetas que suelen caer bien en los días de náuseas (primeras semanas o cuando sube la dosis) */
